@@ -195,7 +195,7 @@ export default function App() {
 
       {/* ── Header ────────────────────────────────────────────────── */}
       <header className="sticky top-0 z-30 border-b border-white/5 relative"
-        style={{ background: 'rgba(2,8,16,0.85)', backdropFilter: 'blur(20px)' }}>
+        style={{ background: 'rgba(2,8,16,0.85)', backdropFilter: 'blur(20px)', WebkitBackdropFilter: 'blur(20px)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-xl flex items-center justify-center"

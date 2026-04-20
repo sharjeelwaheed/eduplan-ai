@@ -29,6 +29,7 @@
     background: rgba(10, 22, 40, 0.7);
     border: 1px solid rgba(0, 255, 136, 0.1);
     border-radius: 1rem;
+    -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
   }
   .card:hover {
